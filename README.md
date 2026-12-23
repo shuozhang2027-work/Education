@@ -1,2 +1,11 @@
 # Education
-Education skills and learning resources (Grade 2 Math mistake tracking &amp; review)
+
+小学教育学习与错题复盘技能仓库。
+
+> 注：GitHub 不支持仓库内直接嵌套子仓库，因此以 `Math/` 子目录组织数学相关技能。
+
+## 目录结构
+
+- [`Math/`](./Math/)：数学错题库搭建、定期复盘与举一反三训练技能
+  - `Math/good-learning` — 结构化学习计划、每日课程、错题复盘（来源：`yoli-mi/good-learning`）
+  - `Math/math-mistake-review-skill` — 数学错题照片转化为结构化复习素材（来源：`xings117/math-mistake-review-skill`）
